@@ -11,7 +11,9 @@ export type ExpressionAttributeValues<
     ? {}
     : {
         ExpressionAttributeValues: {
-          [name in ParseConditionExpressionValues<Expression> as `:${name}`]: Format extends JsonFormat.AttributeValue
+          [
+            name in ParseConditionExpressionValues<Expression> as `:${name}`
+          ]: Format extends JsonFormat.AttributeValue
             ? AttributeValue
             : DocumentValue;
         };
@@ -24,7 +26,9 @@ export type ExpressionAttributeNames<Expression extends string | undefined> =
       ? {}
       : {
           ExpressionAttributeNames: {
-            [name in ParseConditionExpressionNames<Expression> as `#${name}`]: string;
+            [
+              name in ParseConditionExpressionNames<Expression> as `#${name}`
+            ]: string;
           };
         };
 
