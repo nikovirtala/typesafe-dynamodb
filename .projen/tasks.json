@@ -72,17 +72,13 @@
       "name": "clobber",
       "description": "hard resets to HEAD of origin and cleans the local repo",
       "env": {
-        "BRANCH": "$(git branch --show-current)"
+        "BRANCH": "$(git branch --show-current)",
+        "HEAD_COMMIT": "$(git rev-parse --short HEAD)"
       },
       "steps": [
         {
-          "execArgs": [
-            "git",
-            "checkout",
-            "-b",
-            "scratch"
-          ],
-          "name": "save current HEAD in \"scratch\" branch"
+          "exec": "git checkout -B \"scratch-$HEAD_COMMIT\"",
+          "name": "save current HEAD in a \"scratch-<commit>\" branch"
         },
         {
           "exec": "git checkout \"$BRANCH\""
@@ -108,7 +104,7 @@
           "name": "clean all untracked files"
         },
         {
-          "say": "ready to rock! (unpushed commits are under the \"scratch\" branch)"
+          "say": "ready to rock! (unpushed commits are under a \"scratch-<commit>\" branch)"
         }
       ],
       "condition": "git diff --exit-code > /dev/null"
@@ -311,7 +307,7 @@
           "execArgs": [
             "pnpm",
             "dlx",
-            "npm-check-updates@20",
+            "npm-check-updates@22",
             "--upgrade",
             "--target=minor",
             "--peer",
@@ -327,7 +323,13 @@
           "execArgs": [
             "pnpm",
             "update",
+            "@aws-sdk/client-dynamodb",
+            "@aws-sdk/lib-dynamodb",
+            "@aws-sdk/types",
+            "@aws-sdk/util-dynamodb",
             "@nikovirtala/projen-constructs",
+            "@smithy/smithy-client",
+            "@types/aws-lambda",
             "@types/node",
             "@typescript-eslint/eslint-plugin",
             "@typescript-eslint/parser",
@@ -344,12 +346,6 @@
             "typescript",
             "vitest",
             "@vitest/coverage-v8",
-            "@aws-sdk/client-dynamodb",
-            "@aws-sdk/lib-dynamodb",
-            "@aws-sdk/types",
-            "@aws-sdk/util-dynamodb",
-            "@smithy/smithy-client",
-            "@types/aws-lambda",
             "zod"
           ]
         },
