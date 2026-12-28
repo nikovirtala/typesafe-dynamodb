@@ -25,8 +25,8 @@ importers:
         specifier: ^3.996.11
         version: 3.996.11(@aws-sdk/client-dynamodb@3.1197.0)
       '@nikovirtala/projen-constructs':
-        specifier: ^0.5.25
-        version: 0.5.25(@mrgrain/cdk-esbuild@5.8.5(aws-cdk-lib@2.275.0(constructs@10.8.1))(constructs@10.8.1))(constructs@10.8.1)(projen@0.105.46(constructs@10.8.1))
+        specifier: ^0.5.26
+        version: 0.5.26(@mrgrain/cdk-esbuild@5.8.5(aws-cdk-lib@2.275.0(constructs@10.8.1))(constructs@10.8.1))(constructs@10.8.1)(projen@0.105.47(constructs@10.8.1))
       '@smithy/smithy-client':
         specifier: ^4.15.2
         version: 4.15.2
@@ -70,8 +70,8 @@ importers:
         specifier: ^3.10.3
         version: 3.10.3
       projen:
-        specifier: ^0.105.46
-        version: 0.105.46(constructs@10.8.1)
+        specifier: ^0.105.47
+        version: 0.105.47(constructs@10.8.1)
       tsx:
         specifier: ^4.23.16
         version: 4.23.16
@@ -795,8 +795,8 @@ packages:
       aws-cdk-lib: ^2.51.0
       constructs: ^10.5.0
 
-  '@nikovirtala/projen-constructs@0.5.25':
-    resolution: {integrity: sha512-B0M2mFh+e8Y54CkiIRxSSzCphyk+aLWUKvlUZhMVjk/F+RHUwe3lQv9i5ihGKXaUd/nkyR7OIufEitIoWkwFKA==}
+  '@nikovirtala/projen-constructs@0.5.26':
+    resolution: {integrity: sha512-ci7PtwfL1f4rNSP4eb+JHMF5yQBvaR+o3zK4lzSzaqAcZWKrlgR3WhCfWlG5/DcACwTlywFOnZel6jNcHBM/LQ==}
     engines: {node: '>= 26.13.1'}
     peerDependencies:
       '@mrgrain/cdk-esbuild': ^5.10.0
@@ -2280,8 +2280,8 @@ packages:
     engines: {node: '>=14'}
     hasBin: true
 
-  projen@0.105.46:
-    resolution: {integrity: sha512-FZuGs9btt+aftZ2OSM+oGfy+vjikDdxiDaN7MRS2Eu6eyVHLzhuqkxEJ6/Ukvdr4Gu2MDZjQ0iVEr/EnZD6J6w==}
+  projen@0.105.47:
+    resolution: {integrity: sha512-ECqMcnhjOvYIwRrsaBTMxwrEMbN9XugtNpoc4foKkO+iwptwtKuwf1SmsKKZgOLUpz0C8c8WUmcNTe0pJostUw==}
     engines: {node: '>= 22.13.0'}
     hasBin: true
     peerDependencies:
@@ -3323,11 +3323,11 @@ snapshots:
     optionalDependencies:
       esbuild: 0.27.7
 
-  '@nikovirtala/projen-constructs@0.5.25(@mrgrain/cdk-esbuild@5.8.5(aws-cdk-lib@2.275.0(constructs@10.8.1))(constructs@10.8.1))(constructs@10.8.1)(projen@0.105.46(constructs@10.8.1))':
+  '@nikovirtala/projen-constructs@0.5.26(@mrgrain/cdk-esbuild@5.8.5(aws-cdk-lib@2.275.0(constructs@10.8.1))(constructs@10.8.1))(constructs@10.8.1)(projen@0.105.47(constructs@10.8.1))':
     dependencies:
       '@mrgrain/cdk-esbuild': 5.8.5(aws-cdk-lib@2.275.0(constructs@10.8.1))(constructs@10.8.1)
       constructs: 10.8.1
-      projen: 0.105.46(constructs@10.8.1)
+      projen: 0.105.47(constructs@10.8.1)
 
   '@nodable/entities@3.1.0': {}
 
@@ -4945,7 +4945,7 @@ snapshots:
 
   prettier@3.10.3: {}
 
-  projen@0.105.46(constructs@10.8.1):
+  projen@0.105.47(constructs@10.8.1):
     dependencies:
       constructs: 10.8.1
 
