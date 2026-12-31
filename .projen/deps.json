@@ -2,12 +2,12 @@
   "dependencies": [
     {
       "name": "@aws-sdk/client-dynamodb",
-      "version": "^3.1199.0",
+      "version": "^3.1200.0",
       "type": "build"
     },
     {
       "name": "@aws-sdk/lib-dynamodb",
-      "version": "^3.1199.0",
+      "version": "^3.1200.0",
       "type": "build"
     },
     {
@@ -17,7 +17,7 @@
     },
     {
       "name": "@aws-sdk/util-dynamodb",
-      "version": "^3.996.11",
+      "version": "^3.996.12",
       "type": "build"
     },
     {
