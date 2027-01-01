@@ -25,8 +25,8 @@ importers:
         specifier: ^3.996.12
         version: 3.996.12(@aws-sdk/client-dynamodb@3.1200.0)
       '@nikovirtala/projen-constructs':
-        specifier: ^0.5.29
-        version: 0.5.29(@mrgrain/cdk-esbuild@5.8.5(aws-cdk-lib@2.275.0(constructs@10.8.1))(constructs@10.8.1))(constructs@10.8.1)(projen@0.105.50(constructs@10.8.1))
+        specifier: ^0.5.30
+        version: 0.5.30(@mrgrain/cdk-esbuild@5.8.5(aws-cdk-lib@2.275.0(constructs@10.8.1))(constructs@10.8.1))(constructs@10.8.1)(projen@0.105.51(constructs@10.8.1))
       '@smithy/smithy-client':
         specifier: ^4.15.2
         version: 4.15.2
@@ -55,8 +55,8 @@ importers:
         specifier: ^9
         version: 9.39.5
       eslint-config-prettier:
-        specifier: ^10.2.0
-        version: 10.2.0(eslint@9.39.5)
+        specifier: ^10.3.0
+        version: 10.3.0(eslint@9.39.5)
       eslint-import-resolver-typescript:
         specifier: ^4.4.6
         version: 4.4.6(eslint-plugin-import@2.32.0)(eslint@9.39.5)
@@ -65,13 +65,13 @@ importers:
         version: 2.32.0(@typescript-eslint/parser@8.79.0(eslint@9.39.5)(typescript@5.9.3))(eslint-import-resolver-typescript@4.4.6)(eslint@9.39.5)
       eslint-plugin-prettier:
         specifier: ^5.5.7
-        version: 5.5.7(eslint-config-prettier@10.2.0(eslint@9.39.5))(eslint@9.39.5)(prettier@3.10.3)
+        version: 5.5.7(eslint-config-prettier@10.3.0(eslint@9.39.5))(eslint@9.39.5)(prettier@3.10.3)
       prettier:
         specifier: ^3.10.3
         version: 3.10.3
       projen:
-        specifier: ^0.105.50
-        version: 0.105.50(constructs@10.8.1)
+        specifier: ^0.105.51
+        version: 0.105.51(constructs@10.8.1)
       tsx:
         specifier: ^4.23.18
         version: 4.23.18
@@ -795,13 +795,13 @@ packages:
       aws-cdk-lib: ^2.51.0
       constructs: ^10.5.0
 
-  '@nikovirtala/projen-constructs@0.5.29':
-    resolution: {integrity: sha512-U3Bqn/ZGzj3ADIJnB9xX3RYg6mcb9WeaLQm4sjAlmsL27stqXikAlfrmaqwWC9a8KdRAj5BDjo520DrPwPvWPA==}
+  '@nikovirtala/projen-constructs@0.5.30':
+    resolution: {integrity: sha512-lFNRNWncoyVuIcwvd3SvMbtlUuLMHO43ktzeCR/rtAKZehkFjaTuLxms4GbltB401T6w+sl34qlkKYox5i8U3Q==}
     engines: {node: '>= 26.13.1'}
     peerDependencies:
       '@mrgrain/cdk-esbuild': ^5.10.0
       constructs: ^10.8.1
-      projen: ^0.105.49
+      projen: ^0.105.50
     bundledDependencies:
       - '@mrgrain/jsii-struct-builder'
       - case
@@ -1611,8 +1611,8 @@ packages:
     resolution: {integrity: sha512-TtpcNJ3XAzx3Gq8sWRzJaVajRs0uVxA2YAkdb1jm2YkPz4G6egUFAyA3n5vtEIZefPk5Wa4UXbKuS5fKkJWdgA==}
     engines: {node: '>=10'}
 
-  eslint-config-prettier@10.2.0:
-    resolution: {integrity: sha512-cHIX3FC55lfB6ZTW6Gim/z4/y5kXu+GMGvlU8TJ6QzZFMs3M4SPiUvTx1jp8F7lE/hPv0pXAB3J7AcBo/DINvA==}
+  eslint-config-prettier@10.3.0:
+    resolution: {integrity: sha512-eJ3JpQvSw06A4l9S+W+XrOV7ZvDRACHJHibU232CvdU++1dZ5LlbSwi6zbsajrloLpF8TX4uxCTIskIRVeKClQ==}
     hasBin: true
     peerDependencies:
       eslint: '>=7.0.0'
@@ -2296,8 +2296,8 @@ packages:
     engines: {node: '>=14'}
     hasBin: true
 
-  projen@0.105.50:
-    resolution: {integrity: sha512-stgclZBtBCEP/HMYQDecyvkyZGUBiM/MKXJmTTktT7tidjn0d/Tk+oktGg4Fmk7BWqIjIKIdk5Lz7Bam3Q/vmQ==}
+  projen@0.105.51:
+    resolution: {integrity: sha512-g3CQWBqwGP4AF2R1BTEnI/8ThNs/FUd1rXkj9sAmyi6AscCSiBRpSbcljkEjiiA+MaA+owmmyI9//Eko0RpQEQ==}
     engines: {node: '>= 22.13.0'}
     hasBin: true
     peerDependencies:
@@ -3340,11 +3340,11 @@ snapshots:
     optionalDependencies:
       esbuild: 0.27.7
 
-  '@nikovirtala/projen-constructs@0.5.29(@mrgrain/cdk-esbuild@5.8.5(aws-cdk-lib@2.275.0(constructs@10.8.1))(constructs@10.8.1))(constructs@10.8.1)(projen@0.105.50(constructs@10.8.1))':
+  '@nikovirtala/projen-constructs@0.5.30(@mrgrain/cdk-esbuild@5.8.5(aws-cdk-lib@2.275.0(constructs@10.8.1))(constructs@10.8.1))(constructs@10.8.1)(projen@0.105.51(constructs@10.8.1))':
     dependencies:
       '@mrgrain/cdk-esbuild': 5.8.5(aws-cdk-lib@2.275.0(constructs@10.8.1))(constructs@10.8.1)
       constructs: 10.8.1
-      projen: 0.105.50(constructs@10.8.1)
+      projen: 0.105.51(constructs@10.8.1)
 
   '@nodable/entities@3.1.0': {}
 
@@ -4226,7 +4226,7 @@ snapshots:
 
   escape-string-regexp@4.0.0: {}
 
-  eslint-config-prettier@10.2.0(eslint@9.39.5):
+  eslint-config-prettier@10.3.0(eslint@9.39.5):
     dependencies:
       eslint: 9.39.5
 
@@ -4300,14 +4300,14 @@ snapshots:
       - eslint-import-resolver-webpack
       - supports-color
 
-  eslint-plugin-prettier@5.5.7(eslint-config-prettier@10.2.0(eslint@9.39.5))(eslint@9.39.5)(prettier@3.10.3):
+  eslint-plugin-prettier@5.5.7(eslint-config-prettier@10.3.0(eslint@9.39.5))(eslint@9.39.5)(prettier@3.10.3):
     dependencies:
       eslint: 9.39.5
       prettier: 3.10.3
       prettier-linter-helpers: 1.0.1
       synckit: 0.12.4
     optionalDependencies:
-      eslint-config-prettier: 10.2.0(eslint@9.39.5)
+      eslint-config-prettier: 10.3.0(eslint@9.39.5)
 
   eslint-scope@8.4.0:
     dependencies:
@@ -4969,7 +4969,7 @@ snapshots:
 
   prettier@3.10.3: {}
 
-  projen@0.105.50(constructs@10.8.1):
+  projen@0.105.51(constructs@10.8.1):
     dependencies:
       constructs: 10.8.1
 
