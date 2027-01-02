@@ -31,7 +31,7 @@
     "@aws-sdk/lib-dynamodb": "^3.1200.0",
     "@aws-sdk/types": "^3.975.3",
     "@aws-sdk/util-dynamodb": "^3.996.12",
-    "@nikovirtala/projen-constructs": "^0.5.30",
+    "@nikovirtala/projen-constructs": "^0.5.31",
     "@smithy/smithy-client": "^4.15.2",
     "@types/aws-lambda": "^8.10.166",
     "@types/node": "^22",
@@ -46,7 +46,7 @@
     "eslint-plugin-import": "^2.32.0",
     "eslint-plugin-prettier": "^5.5.7",
     "prettier": "^3.10.3",
-    "projen": "^0.105.51",
+    "projen": "^0.105.52",
     "tsx": "^4.23.18",
     "typescript": "^5",
     "vitest": "^4"
